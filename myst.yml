@@ -1,0 +1,28 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 12761b47-6d07-47ba-9270-05c00243f004
+  title: "Reinforcement Learning"
+  # description:
+  keywords: ["machine learning", "reinforcement learning"]
+  github: "https://github.com/mathisdrn/reinforcement-learning/"
+  date: 2026-02-04
+  license:
+    content: CC-BY-SA-4.0
+    code: MIT
+  authors: 
+    - name: Mathis Derenne
+      affiliation: M2 MIASHS - Université de Lyon
+      github: mathisdrn
+  requirements: 
+    - pyproject.toml
+    
+  toc:
+      - file: README.md
+      # - file: src/
+    
+site:
+  template: book-theme
+  options:
+    logo_text: "Reinforcement Learning"
+    hide_search: false
