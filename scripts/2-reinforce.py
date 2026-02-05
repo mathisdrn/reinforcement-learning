@@ -14,10 +14,8 @@
 #     name: python3
 # ---
 
-# %%
-
 # %% [markdown]
-# # Partie 2 : REINFORCE (Policy Gradient)
+# # Partie 2 — REINFORCE (Policy Gradient)
 #
 # ### Imports et configurations
 # %%
@@ -342,7 +340,7 @@ alt.Chart(df_learning).mark_line().encode(
 #
 # Nous comparons la stabilité et la performance pour différents batch sizes : 5, 20, 50.
 #
-# "100, 1000, 5000" trajectoires comme suggéré dans la consigne semble excessif pour chaque pas de gradient étant donné la simplicité du problème, cela ralentirait trop l'exécution. 
+# "100, 1000, 5000" trajectoires comme suggéré dans la consigne semble excessif pour chaque pas de gradient étant donné la simplicité du problème, cela ralentirait trop l'exécution.
 #
 # Nous allons tester des ordres de grandeur raisonnables ou interpréter la consigne comme "nombre total de trajectoires simulées" ou ajuster en conséquence. Nous allons tester des batch sizes plus conséquents comme 5, 20, 50 pour voir l'effet de réduction de variance.
 

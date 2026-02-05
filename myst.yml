@@ -20,7 +20,9 @@ project:
   toc:
       - file: PROJET.md
       - file: notebooks/1-dynamic-programming.ipynb
+        title: Programmation Dynamique
       - file: notebooks/2-reinforce.ipynb
+        title: REINFORCE (Policy Gradient)
     
 site:
   template: book-theme
