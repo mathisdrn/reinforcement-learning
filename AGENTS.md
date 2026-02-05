@@ -7,9 +7,42 @@ Ce projet est un repo pour un cours sur le Reinforcement Learning. Le fichier `P
 ## Règles et conventions
 
 - Ce projet utilise `uv` comme gestionnaire de dépendances.
-- Le code et les commentaires sont en anglais mais les cellules markdown sont en français avec des titres en Sentence case.
+- Exécute le code et vérifie qu'il produit les résultats attendus.
+- Sont installés en tant qu'outils `uv` accessible dans le terminal: 
+    - `ruff`
+    - `ty`
+    - `jupytext`
+    - `jupyter-nbconvert`
+    - `duckdb`
+- Écrire le code et les commentaires en anglais.
+- Écrire les cellules markdown et analyse en français.
+- Écrire les titres des cellules markdown en Sentence case.
 - Le code est réalisé dans des fichiers Python au format Jupytext. 
 - Les fichiers Python doivent éviter d'interagir avec l'utilisateur lors de leur exécution.
+- Nommer les fichiers en utilisant un numéro suivi d'un titre descriptif, séparés par un tiret (ex: `01-data-preprocessing.py`).
+- Créer des fichiers utils.py, plotting.py, metrics.py uniquement lorsqu'il y a beaucoup de code lié à une même thématique (ex: fonctions de visualisation, fonctions de métriques d'évaluation, etc.) ou si le code est réutilisé dans plusieurs notebooks. Sinon, il est préférable de garder le code dans les notebooks/scripts Jupytext pour faciliter la lecture et la compréhension du projet.
+- **Règle pour les notebooks Jupytext**:
+    - **Format Enforcement:** "Always maintain the Jupytext frontmatter at the top of the file. Do not delete the triple dashes (---)."
+    - **Notebook Pairing**: The .py in src/ are paired (global setting in `pyproject.toml`) and automatically synced with .ipynb notebook in notebooks/.
+    - **Kernel Consistency:** "Ensure the kernelspec matches the project environment (e.g., python3) to prevent execution errors when the file is converted back to a notebook." Use the following template for the frontmatter:
+    ```yaml
+# ---
+# jupyter:
+#   jupytext:
+#     text_representation:
+#       extension: .py
+#       format_name: percent
+#       format_version: '1.3'
+#       jupytext_version: 1.19.1
+#   kernelspec:
+#     display_name: Python 3
+#     language: python
+#     name: python3
+# ---
+    ```
+    - **Cell Delimiters:** "When adding new code blocks, use the # %% delimiter to ensure Jupytext recognizes them as distinct notebook cells."
+    - **Metadata Protection:** "Do not modify the jupytext version or format_version unless explicitly instructed."
+
 - Pour la transformation de données, privilégier l'utilisation de la bibliothèque `polars` plutôt que `pandas`.
 - Pour la visualisation, privilégier `altair` plutôt que `matplotlib`.
 - Pour la visualisation, ne pas sauvegarder les figures mais préparer le code permettant de les afficher.
@@ -18,7 +51,7 @@ Ce projet est un repo pour un cours sur le Reinforcement Learning. Le fichier `P
 
 ## Conventions de codage
 
-- Faire usage des type hints Python dans le code.
+- Faire usage des type hints Python dans le code. Utiliser les améliorations de typing introduites dans Python 3.10 (ex: `list[int]` au lieu de `List[int]`). Utiliser from abc.collection import abc pour les types abstraits (ex: `abc.Sequence[int]` au lieu de `list[int]` au lieu des imports `from typing import Sequence`).
 - Faire usage des expressions Polars pour les transformations de données.
 - Penser à une approche Notebook plutôt que script.
 - Limiter l'usage de print si l'objet peut être retourné en fin de cellule directement.

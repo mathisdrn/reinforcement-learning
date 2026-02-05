@@ -1,10 +1,8 @@
-# Reinforcement Learning - Master M2 MIASHS
-
-———————
+# Reinforcement Learning
 
 **Projet : Résolution d’un problème de gestion de stock par programmation dynamique et apprentissage par renforcement**
 
-**Stéphane Chrétien**
+Master M2 MIASHS | Enseignant: **Stéphane Chrétien**
 
 ## Objectif général
 

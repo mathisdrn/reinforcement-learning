@@ -6,7 +6,7 @@ project:
   # description:
   keywords: ["machine learning", "reinforcement learning"]
   github: "https://github.com/mathisdrn/reinforcement-learning/"
-  date: 2026-02-04
+  date: 2026-02-05
   license:
     content: CC-BY-SA-4.0
     code: MIT
@@ -18,8 +18,9 @@ project:
     - pyproject.toml
     
   toc:
-      - file: README.md
-      # - file: src/
+      - file: PROJET.md
+      - file: notebooks/1-dynamic-programming.ipynb
+      - file: notebooks/2-reinforce.ipynb
     
 site:
   template: book-theme
