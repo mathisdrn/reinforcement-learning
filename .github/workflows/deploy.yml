@@ -28,6 +28,8 @@ jobs:
         run: uv sync --all-extras --dev
       - name: Build MyST Site
         run: uv run myst build --html
+        env:
+          BASE_URL: /reinforcement-learning
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
